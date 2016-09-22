@@ -1,4 +1,5 @@
-###### It is critical for software to run smoothly and without error for success of a business and safety. All software should be created under the ISO standard. The ISO-19011 (Management System series of International Standards), outlines the importance of audits to manage an organizations quality process. A international standard for the evaluation of software quality, ISO/IEC 25010:2011, defines quality with an 8 point model:
+> ###### It is critical for software to run smoothly and without error for success of a business and safety. All software should be created under the ISO standard. The ISO-19011 (Management System series of International Standards), outlines the importance of audits to manage an organizations quality process. A international standard for the evaluation of software quality, ISO/IEC 25010:2011, defines quality with an 8 point model:
+> :relaxed:
 
 1. Functionality
 2. Performance
@@ -33,7 +34,7 @@
 
 ## [3] W. E. Deming, "Out of the crisis: quality, productivity and competitive position". Cambridge University Press, 1988.
 
-
+:smile:
 
 
 
