@@ -18,12 +18,24 @@
 
 ****According to Deming, "The difficulty of defining software quality ist to translate future needs of the user onto measurable characteristics".[3] The Consortium for IT Software Development (CISQ) have a 4 point quality model of "What's" to be achieved:****
 
-*Reliability*
+* *Reliability*
+* *Efficiency*
+* *Security*
+* *Maintainability*
+
+> In some ways, the standard of software quality is clear as an idea, but when it comes to implementation it can become unclear. It can be difficult to describe what quality means. This meaning may also vary form person to person, and company to company. David Garvin sums this up neatly and accurately saying that, "Quality is an unusually slipper concept, easy to visualise and yet exasperatingly difficult to define." (David Garvin 1988).
+
+## References:
+
+## [1] A. Sukoco, Fac. of Comput. Sci., Univ. Bandar Lampung, Indonesia, 978-1-4673-1459-6, 14-15 Aug 2012
+
+## [2] D. A. Garvin, Managing Quality - the strategic and competitive edge. New York, NY: Free Press [u.a.], 1988
+
+## [3] W. E. Deming, "Out of the crisis: quality, productivity and competitive position". Cambridge University Press, 1988.
 
 
 
 
 
 
-
-[Whatever](https://github.com/ocawley/ittsqa14/wiki/Articulate-the-concept-of-quality-in-software.)
+[Articulate The Concept Of Quality In Software](https://github.com/ocawley/ittsqa14/wiki/Articulate-the-concept-of-quality-in-software.)
